@@ -19,7 +19,7 @@ declare -r BUILDSYSTEM_WORK_DIR="${ABS_PREFIX_DEV_DIR}/meson"
 declare -r PACKAGE_WORK_DIR="${BUILDSYSTEM_WORK_DIR}/xfwaita"
 declare -r ABS_BUILD_DIR="${PACKAGE_WORK_DIR}/${REL_BUILD_DIR}"
 declare -r ABS_SOURCE_DIR="${PWD%\/*}"
-declare -r ABS_INSTALL_DIR="${PACKAGE_WORK_DIR}/${REL_INSTALL_DIR}"
+declare -r ABS_INSTALL_DIR="${PACKAGE_WORK_DIR}/${REL_INSTALL_DIR}/usr"
 
 # -- -- -- -- -- -- -- -- -- #
 
